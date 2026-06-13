@@ -1,0 +1,5 @@
+:root {
+  --color: #4dffff;
+  --sec-color: #fb8000;
+  --background: #081021;
+}
